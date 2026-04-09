@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adobe Target Practice - Products</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="at.js"></script>
+    <!-- Adobe Target at.js library -->
+    <!-- <script src="https://assets.adobedtm.com/launch-PLACEHOLDER.js" async></script> -->
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Target Practice Site</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h1>Our Products</h1>
+        <p>Browse our collection of premium items</p>
+    </div>
+
+    <!-- Filter Section - Target Test Area -->
+    <section class="filter-section" id="product-filters">
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">All Products</button>
+            <button class="filter-btn" data-category="electronics">Electronics</button>
+            <button class="filter-btn" data-category="clothing">Clothing</button>
+            <button class="filter-btn" data-category="home">Home & Garden</button>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="product-grid-full">
+            <div class="product-card" data-category="electronics">
+                <div class="product-badge">New</div>
+                <img src="https://via.placeholder.com/250x250/4CAF50/ffffff?text=Laptop" alt="Laptop">
+                <h3>Premium Laptop</h3>
+                <p class="product-description">High-performance laptop for professionals</p>
+                <p class="price">$1,299.99</p>
+                <button class="add-to-cart" onclick="addToCart('Laptop')">Add to Cart</button>
+            </div>
+            <div class="product-card" data-category="electronics">
+                <img src="https://via.placeholder.com/250x250/2196F3/ffffff?text=Headphones" alt="Headphones">
+                <h3>Wireless Headphones</h3>
+                <p class="product-description">Premium sound quality</p>
+                <p class="price">$199.99</p>
+                <button class="add-to-cart" onclick="addToCart('Headphones')">Add to Cart</button>
+            </div>
+            <div class="product-card" data-category="clothing">
+                <div class="product-badge sale">Sale</div>
+                <img src="https://via.placeholder.com/250x250/FF9800/ffffff?text=T-Shirt" alt="T-Shirt">
+                <h3>Designer T-Shirt</h3>
+                <p class="product-description">Comfortable cotton blend</p>
+                <p class="price"><span class="old-price">$49.99</span> $29.99</p>
+                <button class="add-to-cart" onclick="addToCart('T-Shirt')">Add to Cart</button>
+            </div>
+            <div class="product-card" data-category="clothing">
+                <img src="https://via.placeholder.com/250x250/9C27B0/ffffff?text=Jeans" alt="Jeans">
+                <h3>Premium Jeans</h3>
+                <p class="product-description">Stylish and durable</p>
+                <p class="price">$89.99</p>
+                <button class="add-to-cart" onclick="addToCart('Jeans')">Add to Cart</button>
+            </div>
+            <div class="product-card" data-category="home">
+                <img src="https://via.placeholder.com/250x250/F44336/ffffff?text=Lamp" alt="Lamp">
+                <h3>Modern Desk Lamp</h3>
+                <p class="product-description">Adjustable LED lamp</p>
+                <p class="price">$59.99</p>
+                <button class="add-to-cart" onclick="addToCart('Lamp')">Add to Cart</button>
+            </div>
+            <div class="product-card" data-category="home">
+                <div class="product-badge">Popular</div>
+                <img src="https://via.placeholder.com/250x250/00BCD4/ffffff?text=Plant" alt="Plant">
+                <h3>Indoor Plant</h3>
+                <p class="product-description">Low-maintenance greenery</p>
+                <p class="price">$24.99</p>
+                <button class="add-to-cart" onclick="addToCart('Plant')">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer Banner - Target Test Area -->
+    <section class="offer-banner" id="special-offer">
+        <div class="offer-content">
+            <h2>Limited Time Offer!</h2>
+            <p>Use code <strong>TARGET20</strong> for 20% off your first order</p>
+            <button class="cta-button">Shop Now</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Target Practice Site. For Adobe Target Certification Practice.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
